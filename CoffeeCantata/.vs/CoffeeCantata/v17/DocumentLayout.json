@@ -1,0 +1,451 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|c:\\users\\shangin_sd\\source\\repos\\coffeecantata\\coffeecantata\\windows\\receiptwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\windows\\receiptwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\windows\\receiptwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\windows\\receiptwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\windows\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\windows\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\authorizationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\authorizationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\helpers\\orderhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\helpers\\orderhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\converts\\discountcolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\converts\\discountcolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\administratorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\administratorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\administratorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\administratorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\windows\\addeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\windows\\addeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\windows\\addeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\windows\\addeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\converts\\bytearraytoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\converts\\bytearraytoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\models\\towars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\models\\towars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\guestpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\guestpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\guestpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\guestpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\models\\dbmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\models\\dbmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\authorizationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\authorizationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\managerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\managerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\pages\\managerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\pages\\managerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\models\\dbmodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\models\\dbmodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\controls\\productcardcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\controls\\productcardcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\coffeecantata\\converts\\discountprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9509548E-242A-462F-9C0A-C752F857656A}|CoffeeCantata\\CoffeeCantata.csproj|solutionrelative:coffeecantata\\converts\\discountprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Models\\Orders.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\Orders.cs",
+              "RelativeToolTip": "CoffeeCantata\\Models\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:47:46.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReceiptWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\ReceiptWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Windows\\ReceiptWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\ReceiptWindow.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Windows\\ReceiptWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:03:45.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReceiptWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\ReceiptWindow.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Windows\\ReceiptWindow.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\ReceiptWindow.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Windows\\ReceiptWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T08:03:34.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\OrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Windows\\OrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\OrderWindow.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Windows\\OrderWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwD8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:03:13.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\OrderWindow.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Windows\\OrderWindow.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\OrderWindow.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Windows\\OrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T08:02:24.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderHelper.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Helpers\\OrderHelper.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Helpers\\OrderHelper.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Helpers\\OrderHelper.cs",
+              "RelativeToolTip": "CoffeeCantata\\Helpers\\OrderHelper.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswEsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:00:33.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Towars.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\Towars.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Models\\Towars.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\Towars.cs",
+              "RelativeToolTip": "CoffeeCantata\\Models\\Towars.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:36:20.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ByteArrayToImageConverter.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Converts\\ByteArrayToImageConverter.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Converts\\ByteArrayToImageConverter.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Converts\\ByteArrayToImageConverter.cs",
+              "RelativeToolTip": "CoffeeCantata\\Converts\\ByteArrayToImageConverter.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:14:25.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\AddEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Windows\\AddEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\AddEditWindow.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Windows\\AddEditWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:02:28.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\AddEditWindow.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Windows\\AddEditWindow.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Windows\\AddEditWindow.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Windows\\AddEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T10:02:03.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdministratorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AdministratorPage.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\AdministratorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AdministratorPage.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\AdministratorPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:57:47.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdministratorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AdministratorPage.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\AdministratorPage.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AdministratorPage.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\AdministratorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T09:57:29.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManagerPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ManagerPage.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\ManagerPage.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ManagerPage.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\ManagerPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:55:35.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManagerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ManagerPage.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\ManagerPage.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ManagerPage.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\ManagerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T09:55:15.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\ClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ClientPage.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\ClientPage.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:55:02.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\ClientPage.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\ClientPage.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\ClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T09:54:11.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DiscountColor.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Converts\\DiscountColor.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Converts\\DiscountColor.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Converts\\DiscountColor.cs",
+              "RelativeToolTip": "CoffeeCantata\\Converts\\DiscountColor.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:46:08.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DiscountPrice.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Converts\\DiscountPrice.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Converts\\DiscountPrice.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Converts\\DiscountPrice.cs",
+              "RelativeToolTip": "CoffeeCantata\\Converts\\DiscountPrice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:44:55.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DBModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\DBModel.edmx",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Models\\DBModel.edmx",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\DBModel.edmx [Diagram1]",
+              "RelativeToolTip": "CoffeeCantata\\Models\\DBModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-14T09:38:13.586Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GuestPage.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\GuestPage.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\GuestPage.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\GuestPage.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\GuestPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:48:45.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GuestPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\GuestPage.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\GuestPage.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\GuestPage.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\GuestPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:50:29.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthorizationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AuthorizationPage.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\AuthorizationPage.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AuthorizationPage.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\AuthorizationPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:42:27.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorizationPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AuthorizationPage.xaml.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Pages\\AuthorizationPage.xaml.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Pages\\AuthorizationPage.xaml.cs",
+              "RelativeToolTip": "CoffeeCantata\\Pages\\AuthorizationPage.xaml.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAQwN0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:46:11.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DBModel.Context.cs",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\DBModel.Context.cs",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Models\\DBModel.Context.cs",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Models\\DBModel.Context.cs",
+              "RelativeToolTip": "CoffeeCantata\\Models\\DBModel.Context.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:50:09.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductCardControl.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Controls\\ProductCardControl.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\Controls\\ProductCardControl.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\Controls\\ProductCardControl.xaml",
+              "RelativeToolTip": "CoffeeCantata\\Controls\\ProductCardControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:45:11.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CoffeeCantata\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\SHangin_SD\\source\\repos\\CoffeeCantata\\CoffeeCantata\\MainWindow.xaml",
+              "RelativeToolTip": "CoffeeCantata\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T07:00:02.437Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

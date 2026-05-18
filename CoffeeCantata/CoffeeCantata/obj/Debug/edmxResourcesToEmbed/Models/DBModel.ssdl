@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище CoffeeCantata.Models" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="EmployeeRoles">
+    <Key>
+      <PropertyRef Name="IDEmployeeRole" />
+    </Key>
+    <Property Name="IDEmployeeRole" Type="int" Nullable="false" />
+    <Property Name="EmployeeRole" Type="nvarchar" MaxLength="25" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Manufactures">
+    <Key>
+      <PropertyRef Name="IDManufactures" />
+    </Key>
+    <Property Name="IDManufactures" Type="int" Nullable="false" />
+    <Property Name="Manufacturer" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Orders">
+    <Key>
+      <PropertyRef Name="IDOrder" />
+    </Key>
+    <Property Name="IDOrder" Type="int" Nullable="false" />
+    <Property Name="OrderNumber" Type="int" Nullable="false" />
+    <Property Name="OrderDate" Type="date" Nullable="false" />
+    <Property Name="DekiveryDate" Type="date" Nullable="false" />
+    <Property Name="IDPicupPoint" Type="int" Nullable="false" />
+    <Property Name="IDAuthorizedCient" Type="int" Nullable="false" />
+    <Property Name="PickupCode" Type="int" Nullable="false" />
+    <Property Name="IDStatus" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="OrderStatuses">
+    <Key>
+      <PropertyRef Name="IDOrderStatus" />
+    </Key>
+    <Property Name="IDOrderStatus" Type="int" Nullable="false" />
+    <Property Name="OrderStatus" Type="nvarchar" MaxLength="10" Nullable="false" />
+  </EntityType>
+  <EntityType Name="OrdersTovars">
+    <Key>
+      <PropertyRef Name="IDOrderTovar" />
+    </Key>
+    <Property Name="IDOrderTovar" Type="int" Nullable="false" />
+    <Property Name="IDOrder" Type="int" Nullable="false" />
+    <Property Name="Quantity" Type="int" Nullable="false" />
+    <Property Name="IDTovar" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="PickupPoints">
+    <Key>
+      <PropertyRef Name="IDPickupPoint" />
+    </Key>
+    <Property Name="IDPickupPoint" Type="int" Nullable="false" />
+    <Property Name="PostalCode" Type="nvarchar" MaxLength="6" Nullable="false" />
+    <Property Name="City" Type="nvarchar" MaxLength="25" Nullable="false" />
+    <Property Name="Street" Type="nvarchar" MaxLength="25" Nullable="false" />
+    <Property Name="Home" Type="nvarchar" MaxLength="10" Nullable="false" />
+  </EntityType>
+  <EntityType Name="ProductCategories">
+    <Key>
+      <PropertyRef Name="IDProductcategorie" />
+    </Key>
+    <Property Name="IDProductcategorie" Type="int" Nullable="false" />
+    <Property Name="ProductCategoru" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Supliers">
+    <Key>
+      <PropertyRef Name="IDSupliers" />
+    </Key>
+    <Property Name="IDSupliers" Type="int" Nullable="false" />
+    <Property Name="Suplier" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="Towars">
+    <Key>
+      <PropertyRef Name="IDTovar" />
+    </Key>
+    <Property Name="IDTovar" Type="int" Nullable="false" />
+    <Property Name="Articleumber" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="ProductName" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="IDUnitOfMeasure" Type="int" Nullable="false" />
+    <Property Name="Price" Type="float" Nullable="false" />
+    <Property Name="IDSupplier" Type="int" Nullable="false" />
+    <Property Name="IDManufacturer" Type="int" Nullable="false" />
+    <Property Name="IDProductCategory" Type="int" Nullable="false" />
+    <Property Name="ActiveDiscount" Type="int" Nullable="false" />
+    <Property Name="StockQuantity" Type="int" Nullable="false" />
+    <Property Name="ProductDescription" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Photo" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="UnitsOfMeasure">
+    <Key>
+      <PropertyRef Name="IDUnitsOfMeasure" />
+    </Key>
+    <Property Name="IDUnitsOfMeasure" Type="int" Nullable="false" />
+    <Property Name="UnitOfMeasure" Type="nvarchar" MaxLength="10" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="IDUsers" />
+    </Key>
+    <Property Name="IDUsers" Type="int" Nullable="false" />
+    <Property Name="IDEmployeeRole" Type="int" Nullable="false" />
+    <Property Name="LasrtName" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="FirstName" Type="nvarchar" MaxLength="10" Nullable="false" />
+    <Property Name="Middlename" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Passwrd" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_Orders_OrderStatuses">
+    <End Role="OrderStatuses" Type="Self.OrderStatuses" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="OrderStatuses">
+        <PropertyRef Name="IDOrderStatus" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="IDStatus" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Orders_PickupPoints">
+    <End Role="PickupPoints" Type="Self.PickupPoints" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PickupPoints">
+        <PropertyRef Name="IDPickupPoint" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="IDPicupPoint" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Orders_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="IDUsers" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="IDAuthorizedCient" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_OrdersTovars_Orders1">
+    <End Role="Orders" Type="Self.Orders" Multiplicity="1" />
+    <End Role="OrdersTovars" Type="Self.OrdersTovars" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="IDOrder" />
+      </Principal>
+      <Dependent Role="OrdersTovars">
+        <PropertyRef Name="IDOrder" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_OrdersTovars_Towars">
+    <End Role="Towars" Type="Self.Towars" Multiplicity="1" />
+    <End Role="OrdersTovars" Type="Self.OrdersTovars" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Towars">
+        <PropertyRef Name="IDTovar" />
+      </Principal>
+      <Dependent Role="OrdersTovars">
+        <PropertyRef Name="IDTovar" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Towars_Manufactures">
+    <End Role="Manufactures" Type="Self.Manufactures" Multiplicity="1" />
+    <End Role="Towars" Type="Self.Towars" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Manufactures">
+        <PropertyRef Name="IDManufactures" />
+      </Principal>
+      <Dependent Role="Towars">
+        <PropertyRef Name="IDManufacturer" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Towars_ProductCategories">
+    <End Role="ProductCategories" Type="Self.ProductCategories" Multiplicity="1" />
+    <End Role="Towars" Type="Self.Towars" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ProductCategories">
+        <PropertyRef Name="IDProductcategorie" />
+      </Principal>
+      <Dependent Role="Towars">
+        <PropertyRef Name="IDProductCategory" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Towars_Supliers">
+    <End Role="Supliers" Type="Self.Supliers" Multiplicity="1" />
+    <End Role="Towars" Type="Self.Towars" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Supliers">
+        <PropertyRef Name="IDSupliers" />
+      </Principal>
+      <Dependent Role="Towars">
+        <PropertyRef Name="IDSupplier" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Towars_UnitsOfMeasure">
+    <End Role="UnitsOfMeasure" Type="Self.UnitsOfMeasure" Multiplicity="1" />
+    <End Role="Towars" Type="Self.Towars" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UnitsOfMeasure">
+        <PropertyRef Name="IDUnitsOfMeasure" />
+      </Principal>
+      <Dependent Role="Towars">
+        <PropertyRef Name="IDUnitOfMeasure" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Users_EmployeeRoles">
+    <End Role="EmployeeRoles" Type="Self.EmployeeRoles" Multiplicity="1" />
+    <End Role="Users" Type="Self.Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="EmployeeRoles">
+        <PropertyRef Name="IDEmployeeRole" />
+      </Principal>
+      <Dependent Role="Users">
+        <PropertyRef Name="IDEmployeeRole" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище CoffeeCantataModelsContainer">
+    <EntitySet Name="EmployeeRoles" EntityType="Self.EmployeeRoles" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Manufactures" EntityType="Self.Manufactures" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Orders" EntityType="Self.Orders" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="OrderStatuses" EntityType="Self.OrderStatuses" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="OrdersTovars" EntityType="Self.OrdersTovars" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PickupPoints" EntityType="Self.PickupPoints" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ProductCategories" EntityType="Self.ProductCategories" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Supliers" EntityType="Self.Supliers" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Towars" EntityType="Self.Towars" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="UnitsOfMeasure" EntityType="Self.UnitsOfMeasure" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Orders_OrderStatuses" Association="Self.FK_Orders_OrderStatuses">
+      <End Role="OrderStatuses" EntitySet="OrderStatuses" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Orders_PickupPoints" Association="Self.FK_Orders_PickupPoints">
+      <End Role="PickupPoints" EntitySet="PickupPoints" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Orders_Users" Association="Self.FK_Orders_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK_OrdersTovars_Orders1" Association="Self.FK_OrdersTovars_Orders1">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="OrdersTovars" EntitySet="OrdersTovars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_OrdersTovars_Towars" Association="Self.FK_OrdersTovars_Towars">
+      <End Role="Towars" EntitySet="Towars" />
+      <End Role="OrdersTovars" EntitySet="OrdersTovars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Towars_Manufactures" Association="Self.FK_Towars_Manufactures">
+      <End Role="Manufactures" EntitySet="Manufactures" />
+      <End Role="Towars" EntitySet="Towars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Towars_ProductCategories" Association="Self.FK_Towars_ProductCategories">
+      <End Role="ProductCategories" EntitySet="ProductCategories" />
+      <End Role="Towars" EntitySet="Towars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Towars_Supliers" Association="Self.FK_Towars_Supliers">
+      <End Role="Supliers" EntitySet="Supliers" />
+      <End Role="Towars" EntitySet="Towars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Towars_UnitsOfMeasure" Association="Self.FK_Towars_UnitsOfMeasure">
+      <End Role="UnitsOfMeasure" EntitySet="UnitsOfMeasure" />
+      <End Role="Towars" EntitySet="Towars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Users_EmployeeRoles" Association="Self.FK_Users_EmployeeRoles">
+      <End Role="EmployeeRoles" EntitySet="EmployeeRoles" />
+      <End Role="Users" EntitySet="Users" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,36 @@
+﻿<Window x:Class="CoffeeCantata.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoffeeCantata"
+        mc:Ignorable="d" 
+        FontFamily="Georgia"
+        Icon="/Images/14.png"
+        Title="Кофейная кантата" 
+        Height="650" 
+        Width="1500"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Background="#F5DEB3">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.2*"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка с логотипом -->
+        <StackPanel Orientation="Horizontal">
+            <Image Source="/Images/14.png" Margin="10" Height="80" Width="80"/>
+            <TextBlock Text="Кофейная кантата" 
+                       VerticalAlignment="Center" 
+                       FontSize="28" 
+                       FontWeight="Bold"
+                       Foreground="#8B4513"/>
+        </StackPanel>
+
+        <!-- Фрейм для навигации -->
+        <Frame x:Name="MainFrame" 
+               NavigationUIVisibility="Hidden" 
+               Grid.Row="1"/>
+    </Grid>
+</Window>

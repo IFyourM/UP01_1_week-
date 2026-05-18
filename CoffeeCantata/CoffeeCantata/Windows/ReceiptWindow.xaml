@@ -1,0 +1,169 @@
+﻿<Window x:Class="CoffeeCantata.Windows.ReceiptWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Талон на получение заказа" 
+        Height="600" 
+        Width="550"
+        WindowStartupLocation="CenterScreen"
+        FontFamily="Georgia"
+        Background="#F5DEB3">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#8B4513" Padding="20">
+            <TextBlock Text="ТАЛОН НА ПОЛУЧЕНИЕ ЗАКАЗА" 
+                       FontSize="22" 
+                       FontWeight="Bold" 
+                       Foreground="White"
+                       HorizontalAlignment="Center"/>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="20" x:Name="ReceiptContentPanel">
+
+                <Border BorderBrush="#8B4513" BorderThickness="2" Padding="10" Margin="0,10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock x:Name="pickupCodeText" 
+                                   TextAlignment="Center" 
+                                   FontSize="32" 
+                                   FontWeight="Bold" 
+                                   Foreground="Red"/>
+                        <TextBlock TextAlignment="Center" FontSize="14">Код получения заказа</TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <Border BorderBrush="#8B4513" BorderThickness="1" Padding="10" Margin="0,10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock>
+                            <Run Text="Дата заказа: "/>
+                            <Run x:Name="orderDateText" FontWeight="Bold"/>
+                        </TextBlock>
+                        <TextBlock Margin="0,5">
+                            <Run Text="Номер заказа: "/>
+                            <Run x:Name="orderNumberText" FontWeight="Bold"/>
+                        </TextBlock>
+                        <TextBlock>
+                            <Run Text="Клиент: "/>
+                            <Run x:Name="clientNameText" FontWeight="Bold"/>
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <!-- Состав заказа -->
+                <Border BorderBrush="#8B4513" BorderThickness="1" Padding="10" Margin="0,10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="СОСТАВ ЗАКАЗА" 
+                                   FontWeight="Bold" 
+                                   FontSize="16" 
+                                   Foreground="#8B4513"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,0,0,10"/>
+
+                        <ListView x:Name="itemsList" Height="200" BorderThickness="0">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <Border BorderBrush="#DDD" BorderThickness="0,0,0,1" Padding="5">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="80"/>
+                                                <ColumnDefinition Width="100"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <StackPanel Grid.Column="0">
+                                                <TextBlock Text="{Binding Product.ProductName}" 
+                                                           FontWeight="Bold"
+                                                           TextWrapping="Wrap"/>
+                                                <TextBlock Text="{Binding Product.ProductDescription}" 
+                                                           FontSize="11"
+                                                           TextTrimming="CharacterEllipsis"/>
+                                            </StackPanel>
+
+                                            <TextBlock Grid.Column="1" 
+                                                       Text="{Binding Quantity}" 
+                                                       VerticalAlignment="Center"
+                                                       FontSize="13"/>
+
+                                            <TextBlock Grid.Column="2" 
+                                                       Text="{Binding TotalPrice}" 
+                                                       VerticalAlignment="Center"
+                                                       FontSize="13"
+                                                       FontWeight="Bold"
+                                                       TextAlignment="Right"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </StackPanel>
+                </Border>
+
+                <Border BorderBrush="#8B4513" BorderThickness="1" Padding="10" Margin="0,10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock TextAlignment="Right">
+                            <Run Text="Сумма без скидки: "/>
+                            <Run x:Name="totalSumText" FontWeight="Bold"/>
+                        </TextBlock>
+                        <TextBlock TextAlignment="Right" Margin="0,5">
+                            <Run Text="Скидка: "/>
+                            <Run x:Name="discountSumText" FontWeight="Bold" Foreground="Red"/>
+                        </TextBlock>
+                        <Line X1="0" X2="450" Y1="0" Y2="0" Stroke="#8B4513" StrokeThickness="1" Margin="0,5"/>
+                        <TextBlock TextAlignment="Right" Margin="0,5" FontSize="18" FontWeight="Bold">
+                            <Run Text="ИТОГО К ОПЛАТЕ: "/>
+                            <Run x:Name="finalSumText" Foreground="Green"/>
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <Border BorderBrush="#8B4513" BorderThickness="1" Padding="10" Margin="0,10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock>
+                            <Run Text="Пункт выдачи: "/>
+                            <Run x:Name="pickupPointText" FontWeight="Bold"/>
+                        </TextBlock>
+                        <TextBlock Margin="0,5">
+                            <Run Text="Срок доставки: "/>
+                            <Run x:Name="deliveryDaysText" FontWeight="Bold"/>
+                            <Run Text=" дня(ей)"/>
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <Border BorderBrush="Green" BorderThickness="1" Background="LightGreen" Padding="10" Margin="0,10" CornerRadius="5">
+                    <TextBlock Text="ВНИМАНИЕ! Сохраните этот талон. Код получения необходим для получения заказа." 
+                               TextWrapping="Wrap"
+                               TextAlignment="Center"
+                               FontWeight="Bold"
+                               FontSize="12"/>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="20">
+            <Button x:Name="savePdfButton" 
+                    Content="Сохранить в PDF" 
+                    Click="savePdfButton_Click" 
+                    Background="#D2691E" 
+                    Margin="10" 
+                    Height="40"
+                    Width="150"
+                    Foreground="White"
+                    FontWeight="Bold"/>
+            <Button x:Name="closeButton" 
+                    Content="Закрыть" 
+                    Click="closeButton_Click" 
+                    Background="#999" 
+                    Margin="10" 
+                    Height="40"
+                    Width="100"
+                    Foreground="White"
+                    FontWeight="Bold"/>
+        </StackPanel>
+    </Grid>
+</Window>
